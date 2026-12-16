@@ -1,0 +1,5 @@
+{
+  "appId": "edu.ejemplo.seguimientoretos",
+  "appName": "Seguimiento de Retos",
+  "webDir": "dist/frontend/browser"
+}
