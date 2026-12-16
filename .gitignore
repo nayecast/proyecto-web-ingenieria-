@@ -4,3 +4,10 @@ node_modules/
 dist/
 
 __pycache__/
+
+.vscode/
+frontend/.angular/
+
+.vscode/
+frontend/.angular/
+documentacion/07-scrum-persistencia-mvc.md
